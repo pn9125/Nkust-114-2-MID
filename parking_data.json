@@ -1,0 +1,3206 @@
+[
+    {
+        "id": "KCG-P-79375",
+        "name": "三民區公有立體停車場1",
+        "district": "三民區",
+        "type": "立體停車場",
+        "total_spots": 249,
+        "available_spots": 65,
+        "charge_info": "每小時 40 元"
+    },
+    {
+        "id": "KCG-P-16826",
+        "name": "三民區公有立體停車場2",
+        "district": "三民區",
+        "type": "立體停車場",
+        "total_spots": 51,
+        "available_spots": 48,
+        "charge_info": "每小時 20 元"
+    },
+    {
+        "id": "KCG-P-77835",
+        "name": "三民區公有平面停車場3",
+        "district": "三民區",
+        "type": "平面停車場",
+        "total_spots": 184,
+        "available_spots": 37,
+        "charge_info": "每小時 40 元"
+    },
+    {
+        "id": "KCG-P-14098",
+        "name": "三民區公有立體停車場4",
+        "district": "三民區",
+        "type": "立體停車場",
+        "total_spots": 259,
+        "available_spots": 195,
+        "charge_info": "每小時 40 元"
+    },
+    {
+        "id": "KCG-P-69365",
+        "name": "三民區公有地下停車場5",
+        "district": "三民區",
+        "type": "地下停車場",
+        "total_spots": 45,
+        "available_spots": 43,
+        "charge_info": "每小時 40 元"
+    },
+    {
+        "id": "KCG-P-59962",
+        "name": "三民區公有立體停車場6",
+        "district": "三民區",
+        "type": "立體停車場",
+        "total_spots": 266,
+        "available_spots": 43,
+        "charge_info": "每小時 20 元"
+    },
+    {
+        "id": "KCG-P-67514",
+        "name": "三民區公有地下停車場7",
+        "district": "三民區",
+        "type": "地下停車場",
+        "total_spots": 100,
+        "available_spots": 80,
+        "charge_info": "每小時 20 元"
+    },
+    {
+        "id": "KCG-P-34259",
+        "name": "三民區公有立體停車場8",
+        "district": "三民區",
+        "type": "立體停車場",
+        "total_spots": 42,
+        "available_spots": 7,
+        "charge_info": "每小時 10 元"
+    },
+    {
+        "id": "KCG-P-45848",
+        "name": "三民區公有平面停車場9",
+        "district": "三民區",
+        "type": "平面停車場",
+        "total_spots": 45,
+        "available_spots": 8,
+        "charge_info": "每小時 40 元"
+    },
+    {
+        "id": "KCG-P-67863",
+        "name": "三民區公有立體停車場10",
+        "district": "三民區",
+        "type": "立體停車場",
+        "total_spots": 58,
+        "available_spots": 18,
+        "charge_info": "每小時 10 元"
+    },
+    {
+        "id": "KCG-P-43012",
+        "name": "三民區公有地下停車場11",
+        "district": "三民區",
+        "type": "地下停車場",
+        "total_spots": 95,
+        "available_spots": 31,
+        "charge_info": "每小時 30 元"
+    },
+    {
+        "id": "KCG-P-86196",
+        "name": "三民區公有平面停車場12",
+        "district": "三民區",
+        "type": "平面停車場",
+        "total_spots": 229,
+        "available_spots": 107,
+        "charge_info": "每小時 40 元"
+    },
+    {
+        "id": "KCG-P-79481",
+        "name": "三民區公有平面停車場13",
+        "district": "三民區",
+        "type": "平面停車場",
+        "total_spots": 141,
+        "available_spots": 32,
+        "charge_info": "每小時 10 元"
+    },
+    {
+        "id": "KCG-P-45020",
+        "name": "三民區公有地下停車場14",
+        "district": "三民區",
+        "type": "地下停車場",
+        "total_spots": 198,
+        "available_spots": 198,
+        "charge_info": "每小時 20 元"
+    },
+    {
+        "id": "KCG-P-63650",
+        "name": "三民區公有平面停車場15",
+        "district": "三民區",
+        "type": "平面停車場",
+        "total_spots": 126,
+        "available_spots": 114,
+        "charge_info": "每小時 20 元"
+    },
+    {
+        "id": "KCG-P-89713",
+        "name": "三民區公有平面停車場16",
+        "district": "三民區",
+        "type": "平面停車場",
+        "total_spots": 136,
+        "available_spots": 21,
+        "charge_info": "每小時 30 元"
+    },
+    {
+        "id": "KCG-P-83269",
+        "name": "三民區公有立體停車場17",
+        "district": "三民區",
+        "type": "立體停車場",
+        "total_spots": 65,
+        "available_spots": 42,
+        "charge_info": "每小時 10 元"
+    },
+    {
+        "id": "KCG-P-69509",
+        "name": "三民區公有立體停車場18",
+        "district": "三民區",
+        "type": "立體停車場",
+        "total_spots": 97,
+        "available_spots": 75,
+        "charge_info": "每小時 40 元"
+    },
+    {
+        "id": "KCG-P-83469",
+        "name": "三民區公有地下停車場19",
+        "district": "三民區",
+        "type": "地下停車場",
+        "total_spots": 203,
+        "available_spots": 183,
+        "charge_info": "每小時 20 元"
+    },
+    {
+        "id": "KCG-P-12459",
+        "name": "三民區公有地下停車場20",
+        "district": "三民區",
+        "type": "地下停車場",
+        "total_spots": 70,
+        "available_spots": 0,
+        "charge_info": "每小時 40 元"
+    },
+    {
+        "id": "KCG-P-86250",
+        "name": "三民區公有地下停車場21",
+        "district": "三民區",
+        "type": "地下停車場",
+        "total_spots": 143,
+        "available_spots": 112,
+        "charge_info": "每小時 20 元"
+    },
+    {
+        "id": "KCG-P-24056",
+        "name": "三民區公有立體停車場22",
+        "district": "三民區",
+        "type": "立體停車場",
+        "total_spots": 236,
+        "available_spots": 40,
+        "charge_info": "每小時 20 元"
+    },
+    {
+        "id": "KCG-P-48764",
+        "name": "三民區公有地下停車場23",
+        "district": "三民區",
+        "type": "地下停車場",
+        "total_spots": 201,
+        "available_spots": 97,
+        "charge_info": "每小時 40 元"
+    },
+    {
+        "id": "KCG-P-64876",
+        "name": "三民區公有平面停車場24",
+        "district": "三民區",
+        "type": "平面停車場",
+        "total_spots": 217,
+        "available_spots": 148,
+        "charge_info": "每小時 20 元"
+    },
+    {
+        "id": "KCG-P-82115",
+        "name": "三民區公有立體停車場25",
+        "district": "三民區",
+        "type": "立體停車場",
+        "total_spots": 280,
+        "available_spots": 164,
+        "charge_info": "每小時 10 元"
+    },
+    {
+        "id": "KCG-P-59757",
+        "name": "三民區公有地下停車場26",
+        "district": "三民區",
+        "type": "地下停車場",
+        "total_spots": 207,
+        "available_spots": 2,
+        "charge_info": "每小時 20 元"
+    },
+    {
+        "id": "KCG-P-58102",
+        "name": "三民區公有平面停車場27",
+        "district": "三民區",
+        "type": "平面停車場",
+        "total_spots": 217,
+        "available_spots": 22,
+        "charge_info": "每小時 10 元"
+    },
+    {
+        "id": "KCG-P-92345",
+        "name": "三民區公有平面停車場28",
+        "district": "三民區",
+        "type": "平面停車場",
+        "total_spots": 275,
+        "available_spots": 114,
+        "charge_info": "每小時 30 元"
+    },
+    {
+        "id": "KCG-P-56713",
+        "name": "三民區公有地下停車場29",
+        "district": "三民區",
+        "type": "地下停車場",
+        "total_spots": 147,
+        "available_spots": 56,
+        "charge_info": "每小時 20 元"
+    },
+    {
+        "id": "KCG-P-86463",
+        "name": "三民區公有地下停車場30",
+        "district": "三民區",
+        "type": "地下停車場",
+        "total_spots": 197,
+        "available_spots": 55,
+        "charge_info": "每小時 10 元"
+    },
+    {
+        "id": "KCG-P-16417",
+        "name": "三民區公有立體停車場31",
+        "district": "三民區",
+        "type": "立體停車場",
+        "total_spots": 292,
+        "available_spots": 5,
+        "charge_info": "每小時 40 元"
+    },
+    {
+        "id": "KCG-P-14644",
+        "name": "三民區公有立體停車場32",
+        "district": "三民區",
+        "type": "立體停車場",
+        "total_spots": 96,
+        "available_spots": 65,
+        "charge_info": "每小時 10 元"
+    },
+    {
+        "id": "KCG-P-29308",
+        "name": "三民區公有地下停車場33",
+        "district": "三民區",
+        "type": "地下停車場",
+        "total_spots": 132,
+        "available_spots": 124,
+        "charge_info": "每小時 10 元"
+    },
+    {
+        "id": "KCG-P-81397",
+        "name": "三民區公有平面停車場34",
+        "district": "三民區",
+        "type": "平面停車場",
+        "total_spots": 239,
+        "available_spots": 20,
+        "charge_info": "每小時 10 元"
+    },
+    {
+        "id": "KCG-P-76910",
+        "name": "三民區公有平面停車場35",
+        "district": "三民區",
+        "type": "平面停車場",
+        "total_spots": 33,
+        "available_spots": 8,
+        "charge_info": "每小時 20 元"
+    },
+    {
+        "id": "KCG-P-77293",
+        "name": "三民區公有立體停車場36",
+        "district": "三民區",
+        "type": "立體停車場",
+        "total_spots": 35,
+        "available_spots": 18,
+        "charge_info": "每小時 40 元"
+    },
+    {
+        "id": "KCG-P-10220",
+        "name": "三民區公有平面停車場37",
+        "district": "三民區",
+        "type": "平面停車場",
+        "total_spots": 182,
+        "available_spots": 126,
+        "charge_info": "每小時 40 元"
+    },
+    {
+        "id": "KCG-P-40968",
+        "name": "三民區公有平面停車場38",
+        "district": "三民區",
+        "type": "平面停車場",
+        "total_spots": 257,
+        "available_spots": 49,
+        "charge_info": "每小時 10 元"
+    },
+    {
+        "id": "KCG-P-11587",
+        "name": "三民區公有立體停車場39",
+        "district": "三民區",
+        "type": "立體停車場",
+        "total_spots": 104,
+        "available_spots": 22,
+        "charge_info": "每小時 20 元"
+    },
+    {
+        "id": "KCG-P-24088",
+        "name": "三民區公有立體停車場40",
+        "district": "三民區",
+        "type": "立體停車場",
+        "total_spots": 121,
+        "available_spots": 48,
+        "charge_info": "每小時 30 元"
+    },
+    {
+        "id": "KCG-P-88124",
+        "name": "三民區公有地下停車場41",
+        "district": "三民區",
+        "type": "地下停車場",
+        "total_spots": 122,
+        "available_spots": 5,
+        "charge_info": "每小時 40 元"
+    },
+    {
+        "id": "KCG-P-88224",
+        "name": "三民區公有立體停車場42",
+        "district": "三民區",
+        "type": "立體停車場",
+        "total_spots": 192,
+        "available_spots": 5,
+        "charge_info": "每小時 40 元"
+    },
+    {
+        "id": "KCG-P-98099",
+        "name": "三民區公有平面停車場43",
+        "district": "三民區",
+        "type": "平面停車場",
+        "total_spots": 55,
+        "available_spots": 25,
+        "charge_info": "每小時 40 元"
+    },
+    {
+        "id": "KCG-P-95684",
+        "name": "左營區公有地下停車場1",
+        "district": "左營區",
+        "type": "地下停車場",
+        "total_spots": 68,
+        "available_spots": 34,
+        "charge_info": "每小時 30 元"
+    },
+    {
+        "id": "KCG-P-84182",
+        "name": "左營區公有平面停車場2",
+        "district": "左營區",
+        "type": "平面停車場",
+        "total_spots": 249,
+        "available_spots": 202,
+        "charge_info": "每小時 20 元"
+    },
+    {
+        "id": "KCG-P-85979",
+        "name": "左營區公有地下停車場3",
+        "district": "左營區",
+        "type": "地下停車場",
+        "total_spots": 245,
+        "available_spots": 1,
+        "charge_info": "每小時 30 元"
+    },
+    {
+        "id": "KCG-P-98817",
+        "name": "左營區公有立體停車場4",
+        "district": "左營區",
+        "type": "立體停車場",
+        "total_spots": 239,
+        "available_spots": 4,
+        "charge_info": "每小時 40 元"
+    },
+    {
+        "id": "KCG-P-61768",
+        "name": "左營區公有平面停車場5",
+        "district": "左營區",
+        "type": "平面停車場",
+        "total_spots": 67,
+        "available_spots": 27,
+        "charge_info": "每小時 20 元"
+    },
+    {
+        "id": "KCG-P-53426",
+        "name": "左營區公有立體停車場6",
+        "district": "左營區",
+        "type": "立體停車場",
+        "total_spots": 153,
+        "available_spots": 51,
+        "charge_info": "每小時 30 元"
+    },
+    {
+        "id": "KCG-P-67471",
+        "name": "左營區公有立體停車場7",
+        "district": "左營區",
+        "type": "立體停車場",
+        "total_spots": 199,
+        "available_spots": 101,
+        "charge_info": "每小時 30 元"
+    },
+    {
+        "id": "KCG-P-48373",
+        "name": "左營區公有立體停車場8",
+        "district": "左營區",
+        "type": "立體停車場",
+        "total_spots": 214,
+        "available_spots": 83,
+        "charge_info": "每小時 30 元"
+    },
+    {
+        "id": "KCG-P-64287",
+        "name": "左營區公有立體停車場9",
+        "district": "左營區",
+        "type": "立體停車場",
+        "total_spots": 40,
+        "available_spots": 2,
+        "charge_info": "每小時 20 元"
+    },
+    {
+        "id": "KCG-P-21288",
+        "name": "左營區公有地下停車場10",
+        "district": "左營區",
+        "type": "地下停車場",
+        "total_spots": 158,
+        "available_spots": 123,
+        "charge_info": "每小時 10 元"
+    },
+    {
+        "id": "KCG-P-76839",
+        "name": "左營區公有平面停車場11",
+        "district": "左營區",
+        "type": "平面停車場",
+        "total_spots": 258,
+        "available_spots": 237,
+        "charge_info": "每小時 40 元"
+    },
+    {
+        "id": "KCG-P-48338",
+        "name": "左營區公有平面停車場12",
+        "district": "左營區",
+        "type": "平面停車場",
+        "total_spots": 101,
+        "available_spots": 78,
+        "charge_info": "每小時 30 元"
+    },
+    {
+        "id": "KCG-P-47933",
+        "name": "左營區公有平面停車場13",
+        "district": "左營區",
+        "type": "平面停車場",
+        "total_spots": 159,
+        "available_spots": 27,
+        "charge_info": "每小時 10 元"
+    },
+    {
+        "id": "KCG-P-48456",
+        "name": "左營區公有地下停車場14",
+        "district": "左營區",
+        "type": "地下停車場",
+        "total_spots": 255,
+        "available_spots": 146,
+        "charge_info": "每小時 30 元"
+    },
+    {
+        "id": "KCG-P-25786",
+        "name": "左營區公有地下停車場15",
+        "district": "左營區",
+        "type": "地下停車場",
+        "total_spots": 141,
+        "available_spots": 85,
+        "charge_info": "每小時 10 元"
+    },
+    {
+        "id": "KCG-P-10581",
+        "name": "左營區公有平面停車場16",
+        "district": "左營區",
+        "type": "平面停車場",
+        "total_spots": 291,
+        "available_spots": 240,
+        "charge_info": "每小時 30 元"
+    },
+    {
+        "id": "KCG-P-22213",
+        "name": "左營區公有平面停車場17",
+        "district": "左營區",
+        "type": "平面停車場",
+        "total_spots": 220,
+        "available_spots": 105,
+        "charge_info": "每小時 10 元"
+    },
+    {
+        "id": "KCG-P-82638",
+        "name": "左營區公有平面停車場18",
+        "district": "左營區",
+        "type": "平面停車場",
+        "total_spots": 262,
+        "available_spots": 124,
+        "charge_info": "每小時 10 元"
+    },
+    {
+        "id": "KCG-P-17041",
+        "name": "左營區公有立體停車場19",
+        "district": "左營區",
+        "type": "立體停車場",
+        "total_spots": 256,
+        "available_spots": 236,
+        "charge_info": "每小時 10 元"
+    },
+    {
+        "id": "KCG-P-54639",
+        "name": "左營區公有地下停車場20",
+        "district": "左營區",
+        "type": "地下停車場",
+        "total_spots": 253,
+        "available_spots": 113,
+        "charge_info": "每小時 10 元"
+    },
+    {
+        "id": "KCG-P-28614",
+        "name": "左營區公有平面停車場21",
+        "district": "左營區",
+        "type": "平面停車場",
+        "total_spots": 210,
+        "available_spots": 185,
+        "charge_info": "每小時 20 元"
+    },
+    {
+        "id": "KCG-P-56368",
+        "name": "左營區公有平面停車場22",
+        "district": "左營區",
+        "type": "平面停車場",
+        "total_spots": 158,
+        "available_spots": 13,
+        "charge_info": "每小時 30 元"
+    },
+    {
+        "id": "KCG-P-90024",
+        "name": "左營區公有平面停車場23",
+        "district": "左營區",
+        "type": "平面停車場",
+        "total_spots": 152,
+        "available_spots": 134,
+        "charge_info": "每小時 40 元"
+    },
+    {
+        "id": "KCG-P-73141",
+        "name": "左營區公有平面停車場24",
+        "district": "左營區",
+        "type": "平面停車場",
+        "total_spots": 252,
+        "available_spots": 9,
+        "charge_info": "每小時 20 元"
+    },
+    {
+        "id": "KCG-P-31660",
+        "name": "左營區公有平面停車場25",
+        "district": "左營區",
+        "type": "平面停車場",
+        "total_spots": 38,
+        "available_spots": 13,
+        "charge_info": "每小時 10 元"
+    },
+    {
+        "id": "KCG-P-36455",
+        "name": "左營區公有平面停車場26",
+        "district": "左營區",
+        "type": "平面停車場",
+        "total_spots": 239,
+        "available_spots": 224,
+        "charge_info": "每小時 10 元"
+    },
+    {
+        "id": "KCG-P-14133",
+        "name": "左營區公有平面停車場27",
+        "district": "左營區",
+        "type": "平面停車場",
+        "total_spots": 196,
+        "available_spots": 126,
+        "charge_info": "每小時 20 元"
+    },
+    {
+        "id": "KCG-P-24880",
+        "name": "左營區公有平面停車場28",
+        "district": "左營區",
+        "type": "平面停車場",
+        "total_spots": 265,
+        "available_spots": 35,
+        "charge_info": "每小時 20 元"
+    },
+    {
+        "id": "KCG-P-86320",
+        "name": "左營區公有平面停車場29",
+        "district": "左營區",
+        "type": "平面停車場",
+        "total_spots": 224,
+        "available_spots": 181,
+        "charge_info": "每小時 20 元"
+    },
+    {
+        "id": "KCG-P-53815",
+        "name": "左營區公有平面停車場30",
+        "district": "左營區",
+        "type": "平面停車場",
+        "total_spots": 224,
+        "available_spots": 125,
+        "charge_info": "每小時 10 元"
+    },
+    {
+        "id": "KCG-P-93319",
+        "name": "左營區公有地下停車場31",
+        "district": "左營區",
+        "type": "地下停車場",
+        "total_spots": 239,
+        "available_spots": 171,
+        "charge_info": "每小時 30 元"
+    },
+    {
+        "id": "KCG-P-38424",
+        "name": "左營區公有立體停車場32",
+        "district": "左營區",
+        "type": "立體停車場",
+        "total_spots": 249,
+        "available_spots": 155,
+        "charge_info": "每小時 30 元"
+    },
+    {
+        "id": "KCG-P-99345",
+        "name": "左營區公有地下停車場33",
+        "district": "左營區",
+        "type": "地下停車場",
+        "total_spots": 92,
+        "available_spots": 50,
+        "charge_info": "每小時 20 元"
+    },
+    {
+        "id": "KCG-P-69560",
+        "name": "左營區公有地下停車場34",
+        "district": "左營區",
+        "type": "地下停車場",
+        "total_spots": 273,
+        "available_spots": 60,
+        "charge_info": "每小時 40 元"
+    },
+    {
+        "id": "KCG-P-50326",
+        "name": "左營區公有立體停車場35",
+        "district": "左營區",
+        "type": "立體停車場",
+        "total_spots": 104,
+        "available_spots": 41,
+        "charge_info": "每小時 40 元"
+    },
+    {
+        "id": "KCG-P-99531",
+        "name": "左營區公有立體停車場36",
+        "district": "左營區",
+        "type": "立體停車場",
+        "total_spots": 88,
+        "available_spots": 80,
+        "charge_info": "每小時 30 元"
+    },
+    {
+        "id": "KCG-P-89822",
+        "name": "左營區公有地下停車場37",
+        "district": "左營區",
+        "type": "地下停車場",
+        "total_spots": 144,
+        "available_spots": 64,
+        "charge_info": "每小時 40 元"
+    },
+    {
+        "id": "KCG-P-50611",
+        "name": "左營區公有地下停車場38",
+        "district": "左營區",
+        "type": "地下停車場",
+        "total_spots": 173,
+        "available_spots": 156,
+        "charge_info": "每小時 10 元"
+    },
+    {
+        "id": "KCG-P-43925",
+        "name": "左營區公有地下停車場39",
+        "district": "左營區",
+        "type": "地下停車場",
+        "total_spots": 235,
+        "available_spots": 105,
+        "charge_info": "每小時 30 元"
+    },
+    {
+        "id": "KCG-P-99901",
+        "name": "左營區公有地下停車場40",
+        "district": "左營區",
+        "type": "地下停車場",
+        "total_spots": 31,
+        "available_spots": 8,
+        "charge_info": "每小時 10 元"
+    },
+    {
+        "id": "KCG-P-92505",
+        "name": "前鎮區公有地下停車場1",
+        "district": "前鎮區",
+        "type": "地下停車場",
+        "total_spots": 99,
+        "available_spots": 84,
+        "charge_info": "每小時 30 元"
+    },
+    {
+        "id": "KCG-P-66229",
+        "name": "前鎮區公有地下停車場2",
+        "district": "前鎮區",
+        "type": "地下停車場",
+        "total_spots": 257,
+        "available_spots": 87,
+        "charge_info": "每小時 40 元"
+    },
+    {
+        "id": "KCG-P-48804",
+        "name": "前鎮區公有平面停車場3",
+        "district": "前鎮區",
+        "type": "平面停車場",
+        "total_spots": 35,
+        "available_spots": 33,
+        "charge_info": "每小時 20 元"
+    },
+    {
+        "id": "KCG-P-11981",
+        "name": "前鎮區公有地下停車場4",
+        "district": "前鎮區",
+        "type": "地下停車場",
+        "total_spots": 63,
+        "available_spots": 60,
+        "charge_info": "每小時 20 元"
+    },
+    {
+        "id": "KCG-P-98806",
+        "name": "前鎮區公有立體停車場5",
+        "district": "前鎮區",
+        "type": "立體停車場",
+        "total_spots": 58,
+        "available_spots": 43,
+        "charge_info": "每小時 10 元"
+    },
+    {
+        "id": "KCG-P-76198",
+        "name": "前鎮區公有立體停車場6",
+        "district": "前鎮區",
+        "type": "立體停車場",
+        "total_spots": 261,
+        "available_spots": 172,
+        "charge_info": "每小時 20 元"
+    },
+    {
+        "id": "KCG-P-47269",
+        "name": "前鎮區公有立體停車場7",
+        "district": "前鎮區",
+        "type": "立體停車場",
+        "total_spots": 86,
+        "available_spots": 80,
+        "charge_info": "每小時 20 元"
+    },
+    {
+        "id": "KCG-P-24893",
+        "name": "前鎮區公有平面停車場8",
+        "district": "前鎮區",
+        "type": "平面停車場",
+        "total_spots": 245,
+        "available_spots": 56,
+        "charge_info": "每小時 10 元"
+    },
+    {
+        "id": "KCG-P-86499",
+        "name": "前鎮區公有立體停車場9",
+        "district": "前鎮區",
+        "type": "立體停車場",
+        "total_spots": 168,
+        "available_spots": 38,
+        "charge_info": "每小時 40 元"
+    },
+    {
+        "id": "KCG-P-95369",
+        "name": "前鎮區公有立體停車場10",
+        "district": "前鎮區",
+        "type": "立體停車場",
+        "total_spots": 184,
+        "available_spots": 156,
+        "charge_info": "每小時 30 元"
+    },
+    {
+        "id": "KCG-P-59573",
+        "name": "前鎮區公有立體停車場11",
+        "district": "前鎮區",
+        "type": "立體停車場",
+        "total_spots": 44,
+        "available_spots": 12,
+        "charge_info": "每小時 40 元"
+    },
+    {
+        "id": "KCG-P-39077",
+        "name": "前鎮區公有立體停車場12",
+        "district": "前鎮區",
+        "type": "立體停車場",
+        "total_spots": 84,
+        "available_spots": 4,
+        "charge_info": "每小時 20 元"
+    },
+    {
+        "id": "KCG-P-60481",
+        "name": "前鎮區公有地下停車場13",
+        "district": "前鎮區",
+        "type": "地下停車場",
+        "total_spots": 67,
+        "available_spots": 24,
+        "charge_info": "每小時 20 元"
+    },
+    {
+        "id": "KCG-P-62277",
+        "name": "前鎮區公有立體停車場14",
+        "district": "前鎮區",
+        "type": "立體停車場",
+        "total_spots": 144,
+        "available_spots": 62,
+        "charge_info": "每小時 10 元"
+    },
+    {
+        "id": "KCG-P-20671",
+        "name": "前鎮區公有平面停車場15",
+        "district": "前鎮區",
+        "type": "平面停車場",
+        "total_spots": 32,
+        "available_spots": 14,
+        "charge_info": "每小時 40 元"
+    },
+    {
+        "id": "KCG-P-99870",
+        "name": "前鎮區公有立體停車場16",
+        "district": "前鎮區",
+        "type": "立體停車場",
+        "total_spots": 46,
+        "available_spots": 12,
+        "charge_info": "每小時 40 元"
+    },
+    {
+        "id": "KCG-P-81498",
+        "name": "前鎮區公有平面停車場17",
+        "district": "前鎮區",
+        "type": "平面停車場",
+        "total_spots": 126,
+        "available_spots": 64,
+        "charge_info": "每小時 30 元"
+    },
+    {
+        "id": "KCG-P-79390",
+        "name": "前鎮區公有地下停車場18",
+        "district": "前鎮區",
+        "type": "地下停車場",
+        "total_spots": 268,
+        "available_spots": 232,
+        "charge_info": "每小時 30 元"
+    },
+    {
+        "id": "KCG-P-50862",
+        "name": "前鎮區公有平面停車場19",
+        "district": "前鎮區",
+        "type": "平面停車場",
+        "total_spots": 125,
+        "available_spots": 114,
+        "charge_info": "每小時 10 元"
+    },
+    {
+        "id": "KCG-P-74639",
+        "name": "前鎮區公有地下停車場20",
+        "district": "前鎮區",
+        "type": "地下停車場",
+        "total_spots": 101,
+        "available_spots": 38,
+        "charge_info": "每小時 40 元"
+    },
+    {
+        "id": "KCG-P-62555",
+        "name": "前鎮區公有立體停車場21",
+        "district": "前鎮區",
+        "type": "立體停車場",
+        "total_spots": 121,
+        "available_spots": 41,
+        "charge_info": "每小時 40 元"
+    },
+    {
+        "id": "KCG-P-89768",
+        "name": "前鎮區公有地下停車場22",
+        "district": "前鎮區",
+        "type": "地下停車場",
+        "total_spots": 280,
+        "available_spots": 198,
+        "charge_info": "每小時 10 元"
+    },
+    {
+        "id": "KCG-P-37530",
+        "name": "前鎮區公有立體停車場23",
+        "district": "前鎮區",
+        "type": "立體停車場",
+        "total_spots": 99,
+        "available_spots": 88,
+        "charge_info": "每小時 30 元"
+    },
+    {
+        "id": "KCG-P-51957",
+        "name": "前鎮區公有立體停車場24",
+        "district": "前鎮區",
+        "type": "立體停車場",
+        "total_spots": 94,
+        "available_spots": 19,
+        "charge_info": "每小時 20 元"
+    },
+    {
+        "id": "KCG-P-79173",
+        "name": "前鎮區公有立體停車場25",
+        "district": "前鎮區",
+        "type": "立體停車場",
+        "total_spots": 272,
+        "available_spots": 110,
+        "charge_info": "每小時 10 元"
+    },
+    {
+        "id": "KCG-P-22614",
+        "name": "前鎮區公有平面停車場26",
+        "district": "前鎮區",
+        "type": "平面停車場",
+        "total_spots": 243,
+        "available_spots": 181,
+        "charge_info": "每小時 10 元"
+    },
+    {
+        "id": "KCG-P-57586",
+        "name": "前鎮區公有地下停車場27",
+        "district": "前鎮區",
+        "type": "地下停車場",
+        "total_spots": 226,
+        "available_spots": 2,
+        "charge_info": "每小時 10 元"
+    },
+    {
+        "id": "KCG-P-52172",
+        "name": "前鎮區公有平面停車場28",
+        "district": "前鎮區",
+        "type": "平面停車場",
+        "total_spots": 173,
+        "available_spots": 41,
+        "charge_info": "每小時 10 元"
+    },
+    {
+        "id": "KCG-P-68274",
+        "name": "苓雅區公有平面停車場1",
+        "district": "苓雅區",
+        "type": "平面停車場",
+        "total_spots": 290,
+        "available_spots": 196,
+        "charge_info": "每小時 30 元"
+    },
+    {
+        "id": "KCG-P-32502",
+        "name": "苓雅區公有立體停車場2",
+        "district": "苓雅區",
+        "type": "立體停車場",
+        "total_spots": 41,
+        "available_spots": 30,
+        "charge_info": "每小時 20 元"
+    },
+    {
+        "id": "KCG-P-36147",
+        "name": "苓雅區公有地下停車場3",
+        "district": "苓雅區",
+        "type": "地下停車場",
+        "total_spots": 49,
+        "available_spots": 8,
+        "charge_info": "每小時 10 元"
+    },
+    {
+        "id": "KCG-P-82309",
+        "name": "苓雅區公有平面停車場4",
+        "district": "苓雅區",
+        "type": "平面停車場",
+        "total_spots": 252,
+        "available_spots": 204,
+        "charge_info": "每小時 20 元"
+    },
+    {
+        "id": "KCG-P-80142",
+        "name": "苓雅區公有立體停車場5",
+        "district": "苓雅區",
+        "type": "立體停車場",
+        "total_spots": 294,
+        "available_spots": 179,
+        "charge_info": "每小時 40 元"
+    },
+    {
+        "id": "KCG-P-38352",
+        "name": "苓雅區公有平面停車場6",
+        "district": "苓雅區",
+        "type": "平面停車場",
+        "total_spots": 97,
+        "available_spots": 64,
+        "charge_info": "每小時 20 元"
+    },
+    {
+        "id": "KCG-P-43129",
+        "name": "苓雅區公有平面停車場7",
+        "district": "苓雅區",
+        "type": "平面停車場",
+        "total_spots": 108,
+        "available_spots": 47,
+        "charge_info": "每小時 20 元"
+    },
+    {
+        "id": "KCG-P-24291",
+        "name": "苓雅區公有地下停車場8",
+        "district": "苓雅區",
+        "type": "地下停車場",
+        "total_spots": 124,
+        "available_spots": 110,
+        "charge_info": "每小時 20 元"
+    },
+    {
+        "id": "KCG-P-24118",
+        "name": "苓雅區公有平面停車場9",
+        "district": "苓雅區",
+        "type": "平面停車場",
+        "total_spots": 119,
+        "available_spots": 59,
+        "charge_info": "每小時 10 元"
+    },
+    {
+        "id": "KCG-P-39800",
+        "name": "苓雅區公有地下停車場10",
+        "district": "苓雅區",
+        "type": "地下停車場",
+        "total_spots": 106,
+        "available_spots": 5,
+        "charge_info": "每小時 40 元"
+    },
+    {
+        "id": "KCG-P-31332",
+        "name": "苓雅區公有地下停車場11",
+        "district": "苓雅區",
+        "type": "地下停車場",
+        "total_spots": 236,
+        "available_spots": 28,
+        "charge_info": "每小時 20 元"
+    },
+    {
+        "id": "KCG-P-76438",
+        "name": "苓雅區公有平面停車場12",
+        "district": "苓雅區",
+        "type": "平面停車場",
+        "total_spots": 296,
+        "available_spots": 77,
+        "charge_info": "每小時 40 元"
+    },
+    {
+        "id": "KCG-P-35169",
+        "name": "苓雅區公有立體停車場13",
+        "district": "苓雅區",
+        "type": "立體停車場",
+        "total_spots": 226,
+        "available_spots": 145,
+        "charge_info": "每小時 40 元"
+    },
+    {
+        "id": "KCG-P-90220",
+        "name": "苓雅區公有地下停車場14",
+        "district": "苓雅區",
+        "type": "地下停車場",
+        "total_spots": 114,
+        "available_spots": 112,
+        "charge_info": "每小時 10 元"
+    },
+    {
+        "id": "KCG-P-84786",
+        "name": "苓雅區公有立體停車場15",
+        "district": "苓雅區",
+        "type": "立體停車場",
+        "total_spots": 177,
+        "available_spots": 44,
+        "charge_info": "每小時 20 元"
+    },
+    {
+        "id": "KCG-P-44602",
+        "name": "苓雅區公有平面停車場16",
+        "district": "苓雅區",
+        "type": "平面停車場",
+        "total_spots": 295,
+        "available_spots": 77,
+        "charge_info": "每小時 20 元"
+    },
+    {
+        "id": "KCG-P-43865",
+        "name": "苓雅區公有地下停車場17",
+        "district": "苓雅區",
+        "type": "地下停車場",
+        "total_spots": 273,
+        "available_spots": 204,
+        "charge_info": "每小時 40 元"
+    },
+    {
+        "id": "KCG-P-89473",
+        "name": "苓雅區公有地下停車場18",
+        "district": "苓雅區",
+        "type": "地下停車場",
+        "total_spots": 90,
+        "available_spots": 45,
+        "charge_info": "每小時 30 元"
+    },
+    {
+        "id": "KCG-P-32531",
+        "name": "苓雅區公有立體停車場19",
+        "district": "苓雅區",
+        "type": "立體停車場",
+        "total_spots": 257,
+        "available_spots": 249,
+        "charge_info": "每小時 40 元"
+    },
+    {
+        "id": "KCG-P-34329",
+        "name": "苓雅區公有立體停車場20",
+        "district": "苓雅區",
+        "type": "立體停車場",
+        "total_spots": 35,
+        "available_spots": 34,
+        "charge_info": "每小時 10 元"
+    },
+    {
+        "id": "KCG-P-37342",
+        "name": "苓雅區公有立體停車場21",
+        "district": "苓雅區",
+        "type": "立體停車場",
+        "total_spots": 210,
+        "available_spots": 177,
+        "charge_info": "每小時 40 元"
+    },
+    {
+        "id": "KCG-P-55797",
+        "name": "苓雅區公有立體停車場22",
+        "district": "苓雅區",
+        "type": "立體停車場",
+        "total_spots": 133,
+        "available_spots": 110,
+        "charge_info": "每小時 20 元"
+    },
+    {
+        "id": "KCG-P-19996",
+        "name": "苓雅區公有平面停車場23",
+        "district": "苓雅區",
+        "type": "平面停車場",
+        "total_spots": 151,
+        "available_spots": 141,
+        "charge_info": "每小時 40 元"
+    },
+    {
+        "id": "KCG-P-60288",
+        "name": "苓雅區公有地下停車場24",
+        "district": "苓雅區",
+        "type": "地下停車場",
+        "total_spots": 161,
+        "available_spots": 85,
+        "charge_info": "每小時 30 元"
+    },
+    {
+        "id": "KCG-P-71297",
+        "name": "苓雅區公有平面停車場25",
+        "district": "苓雅區",
+        "type": "平面停車場",
+        "total_spots": 293,
+        "available_spots": 265,
+        "charge_info": "每小時 30 元"
+    },
+    {
+        "id": "KCG-P-45318",
+        "name": "苓雅區公有立體停車場26",
+        "district": "苓雅區",
+        "type": "立體停車場",
+        "total_spots": 49,
+        "available_spots": 3,
+        "charge_info": "每小時 20 元"
+    },
+    {
+        "id": "KCG-P-56515",
+        "name": "苓雅區公有立體停車場27",
+        "district": "苓雅區",
+        "type": "立體停車場",
+        "total_spots": 218,
+        "available_spots": 145,
+        "charge_info": "每小時 20 元"
+    },
+    {
+        "id": "KCG-P-66836",
+        "name": "苓雅區公有地下停車場28",
+        "district": "苓雅區",
+        "type": "地下停車場",
+        "total_spots": 247,
+        "available_spots": 60,
+        "charge_info": "每小時 40 元"
+    },
+    {
+        "id": "KCG-P-46326",
+        "name": "苓雅區公有平面停車場29",
+        "district": "苓雅區",
+        "type": "平面停車場",
+        "total_spots": 37,
+        "available_spots": 7,
+        "charge_info": "每小時 20 元"
+    },
+    {
+        "id": "KCG-P-51402",
+        "name": "苓雅區公有地下停車場30",
+        "district": "苓雅區",
+        "type": "地下停車場",
+        "total_spots": 45,
+        "available_spots": 33,
+        "charge_info": "每小時 30 元"
+    },
+    {
+        "id": "KCG-P-63091",
+        "name": "鳳山區公有平面停車場1",
+        "district": "鳳山區",
+        "type": "平面停車場",
+        "total_spots": 73,
+        "available_spots": 35,
+        "charge_info": "每小時 20 元"
+    },
+    {
+        "id": "KCG-P-80208",
+        "name": "鳳山區公有立體停車場2",
+        "district": "鳳山區",
+        "type": "立體停車場",
+        "total_spots": 201,
+        "available_spots": 105,
+        "charge_info": "每小時 10 元"
+    },
+    {
+        "id": "KCG-P-32843",
+        "name": "鳳山區公有平面停車場3",
+        "district": "鳳山區",
+        "type": "平面停車場",
+        "total_spots": 205,
+        "available_spots": 154,
+        "charge_info": "每小時 40 元"
+    },
+    {
+        "id": "KCG-P-89996",
+        "name": "鳳山區公有立體停車場4",
+        "district": "鳳山區",
+        "type": "立體停車場",
+        "total_spots": 67,
+        "available_spots": 8,
+        "charge_info": "每小時 10 元"
+    },
+    {
+        "id": "KCG-P-79743",
+        "name": "鳳山區公有立體停車場5",
+        "district": "鳳山區",
+        "type": "立體停車場",
+        "total_spots": 290,
+        "available_spots": 245,
+        "charge_info": "每小時 20 元"
+    },
+    {
+        "id": "KCG-P-97429",
+        "name": "鳳山區公有立體停車場6",
+        "district": "鳳山區",
+        "type": "立體停車場",
+        "total_spots": 152,
+        "available_spots": 85,
+        "charge_info": "每小時 40 元"
+    },
+    {
+        "id": "KCG-P-63272",
+        "name": "鳳山區公有平面停車場7",
+        "district": "鳳山區",
+        "type": "平面停車場",
+        "total_spots": 257,
+        "available_spots": 67,
+        "charge_info": "每小時 40 元"
+    },
+    {
+        "id": "KCG-P-94017",
+        "name": "鳳山區公有平面停車場8",
+        "district": "鳳山區",
+        "type": "平面停車場",
+        "total_spots": 116,
+        "available_spots": 79,
+        "charge_info": "每小時 20 元"
+    },
+    {
+        "id": "KCG-P-20251",
+        "name": "鳳山區公有立體停車場9",
+        "district": "鳳山區",
+        "type": "立體停車場",
+        "total_spots": 149,
+        "available_spots": 3,
+        "charge_info": "每小時 10 元"
+    },
+    {
+        "id": "KCG-P-88711",
+        "name": "鳳山區公有地下停車場10",
+        "district": "鳳山區",
+        "type": "地下停車場",
+        "total_spots": 108,
+        "available_spots": 57,
+        "charge_info": "每小時 10 元"
+    },
+    {
+        "id": "KCG-P-30060",
+        "name": "鳳山區公有地下停車場11",
+        "district": "鳳山區",
+        "type": "地下停車場",
+        "total_spots": 158,
+        "available_spots": 122,
+        "charge_info": "每小時 10 元"
+    },
+    {
+        "id": "KCG-P-27401",
+        "name": "鳳山區公有平面停車場12",
+        "district": "鳳山區",
+        "type": "平面停車場",
+        "total_spots": 167,
+        "available_spots": 36,
+        "charge_info": "每小時 10 元"
+    },
+    {
+        "id": "KCG-P-94338",
+        "name": "鳳山區公有平面停車場13",
+        "district": "鳳山區",
+        "type": "平面停車場",
+        "total_spots": 38,
+        "available_spots": 23,
+        "charge_info": "每小時 20 元"
+    },
+    {
+        "id": "KCG-P-26819",
+        "name": "鳳山區公有平面停車場14",
+        "district": "鳳山區",
+        "type": "平面停車場",
+        "total_spots": 95,
+        "available_spots": 68,
+        "charge_info": "每小時 30 元"
+    },
+    {
+        "id": "KCG-P-34799",
+        "name": "鳳山區公有平面停車場15",
+        "district": "鳳山區",
+        "type": "平面停車場",
+        "total_spots": 117,
+        "available_spots": 31,
+        "charge_info": "每小時 20 元"
+    },
+    {
+        "id": "KCG-P-58894",
+        "name": "鳳山區公有立體停車場16",
+        "district": "鳳山區",
+        "type": "立體停車場",
+        "total_spots": 126,
+        "available_spots": 20,
+        "charge_info": "每小時 20 元"
+    },
+    {
+        "id": "KCG-P-88209",
+        "name": "鳳山區公有地下停車場17",
+        "district": "鳳山區",
+        "type": "地下停車場",
+        "total_spots": 132,
+        "available_spots": 33,
+        "charge_info": "每小時 40 元"
+    },
+    {
+        "id": "KCG-P-71472",
+        "name": "鳳山區公有地下停車場18",
+        "district": "鳳山區",
+        "type": "地下停車場",
+        "total_spots": 101,
+        "available_spots": 56,
+        "charge_info": "每小時 20 元"
+    },
+    {
+        "id": "KCG-P-77302",
+        "name": "鳳山區公有平面停車場19",
+        "district": "鳳山區",
+        "type": "平面停車場",
+        "total_spots": 38,
+        "available_spots": 3,
+        "charge_info": "每小時 10 元"
+    },
+    {
+        "id": "KCG-P-66601",
+        "name": "鳳山區公有立體停車場20",
+        "district": "鳳山區",
+        "type": "立體停車場",
+        "total_spots": 53,
+        "available_spots": 34,
+        "charge_info": "每小時 40 元"
+    },
+    {
+        "id": "KCG-P-16885",
+        "name": "鳳山區公有平面停車場21",
+        "district": "鳳山區",
+        "type": "平面停車場",
+        "total_spots": 124,
+        "available_spots": 58,
+        "charge_info": "每小時 40 元"
+    },
+    {
+        "id": "KCG-P-91279",
+        "name": "鳳山區公有地下停車場22",
+        "district": "鳳山區",
+        "type": "地下停車場",
+        "total_spots": 81,
+        "available_spots": 21,
+        "charge_info": "每小時 40 元"
+    },
+    {
+        "id": "KCG-P-61164",
+        "name": "鳳山區公有平面停車場23",
+        "district": "鳳山區",
+        "type": "平面停車場",
+        "total_spots": 221,
+        "available_spots": 203,
+        "charge_info": "每小時 20 元"
+    },
+    {
+        "id": "KCG-P-45979",
+        "name": "鳳山區公有地下停車場24",
+        "district": "鳳山區",
+        "type": "地下停車場",
+        "total_spots": 225,
+        "available_spots": 4,
+        "charge_info": "每小時 40 元"
+    },
+    {
+        "id": "KCG-P-37583",
+        "name": "鳳山區公有平面停車場25",
+        "district": "鳳山區",
+        "type": "平面停車場",
+        "total_spots": 42,
+        "available_spots": 33,
+        "charge_info": "每小時 30 元"
+    },
+    {
+        "id": "KCG-P-52749",
+        "name": "鳳山區公有立體停車場26",
+        "district": "鳳山區",
+        "type": "立體停車場",
+        "total_spots": 51,
+        "available_spots": 3,
+        "charge_info": "每小時 30 元"
+    },
+    {
+        "id": "KCG-P-93594",
+        "name": "鼓山區公有平面停車場1",
+        "district": "鼓山區",
+        "type": "平面停車場",
+        "total_spots": 131,
+        "available_spots": 57,
+        "charge_info": "每小時 20 元"
+    },
+    {
+        "id": "KCG-P-12029",
+        "name": "鼓山區公有立體停車場2",
+        "district": "鼓山區",
+        "type": "立體停車場",
+        "total_spots": 126,
+        "available_spots": 68,
+        "charge_info": "每小時 10 元"
+    },
+    {
+        "id": "KCG-P-34306",
+        "name": "鼓山區公有立體停車場3",
+        "district": "鼓山區",
+        "type": "立體停車場",
+        "total_spots": 276,
+        "available_spots": 19,
+        "charge_info": "每小時 10 元"
+    },
+    {
+        "id": "KCG-P-72789",
+        "name": "鼓山區公有平面停車場4",
+        "district": "鼓山區",
+        "type": "平面停車場",
+        "total_spots": 173,
+        "available_spots": 102,
+        "charge_info": "每小時 40 元"
+    },
+    {
+        "id": "KCG-P-86280",
+        "name": "鼓山區公有立體停車場5",
+        "district": "鼓山區",
+        "type": "立體停車場",
+        "total_spots": 103,
+        "available_spots": 83,
+        "charge_info": "每小時 10 元"
+    },
+    {
+        "id": "KCG-P-24711",
+        "name": "鼓山區公有平面停車場6",
+        "district": "鼓山區",
+        "type": "平面停車場",
+        "total_spots": 52,
+        "available_spots": 27,
+        "charge_info": "每小時 30 元"
+    },
+    {
+        "id": "KCG-P-87744",
+        "name": "鼓山區公有地下停車場7",
+        "district": "鼓山區",
+        "type": "地下停車場",
+        "total_spots": 223,
+        "available_spots": 30,
+        "charge_info": "每小時 20 元"
+    },
+    {
+        "id": "KCG-P-47614",
+        "name": "鼓山區公有地下停車場8",
+        "district": "鼓山區",
+        "type": "地下停車場",
+        "total_spots": 48,
+        "available_spots": 33,
+        "charge_info": "每小時 10 元"
+    },
+    {
+        "id": "KCG-P-46390",
+        "name": "鼓山區公有立體停車場9",
+        "district": "鼓山區",
+        "type": "立體停車場",
+        "total_spots": 295,
+        "available_spots": 83,
+        "charge_info": "每小時 30 元"
+    },
+    {
+        "id": "KCG-P-20875",
+        "name": "鼓山區公有平面停車場10",
+        "district": "鼓山區",
+        "type": "平面停車場",
+        "total_spots": 167,
+        "available_spots": 110,
+        "charge_info": "每小時 20 元"
+    },
+    {
+        "id": "KCG-P-92645",
+        "name": "鼓山區公有立體停車場11",
+        "district": "鼓山區",
+        "type": "立體停車場",
+        "total_spots": 157,
+        "available_spots": 38,
+        "charge_info": "每小時 10 元"
+    },
+    {
+        "id": "KCG-P-22573",
+        "name": "鼓山區公有平面停車場12",
+        "district": "鼓山區",
+        "type": "平面停車場",
+        "total_spots": 177,
+        "available_spots": 52,
+        "charge_info": "每小時 20 元"
+    },
+    {
+        "id": "KCG-P-73000",
+        "name": "鼓山區公有立體停車場13",
+        "district": "鼓山區",
+        "type": "立體停車場",
+        "total_spots": 132,
+        "available_spots": 90,
+        "charge_info": "每小時 30 元"
+    },
+    {
+        "id": "KCG-P-76276",
+        "name": "鼓山區公有立體停車場14",
+        "district": "鼓山區",
+        "type": "立體停車場",
+        "total_spots": 232,
+        "available_spots": 175,
+        "charge_info": "每小時 30 元"
+    },
+    {
+        "id": "KCG-P-98641",
+        "name": "鼓山區公有平面停車場15",
+        "district": "鼓山區",
+        "type": "平面停車場",
+        "total_spots": 147,
+        "available_spots": 91,
+        "charge_info": "每小時 10 元"
+    },
+    {
+        "id": "KCG-P-68470",
+        "name": "鼓山區公有地下停車場16",
+        "district": "鼓山區",
+        "type": "地下停車場",
+        "total_spots": 296,
+        "available_spots": 4,
+        "charge_info": "每小時 20 元"
+    },
+    {
+        "id": "KCG-P-91945",
+        "name": "鼓山區公有立體停車場17",
+        "district": "鼓山區",
+        "type": "立體停車場",
+        "total_spots": 152,
+        "available_spots": 90,
+        "charge_info": "每小時 30 元"
+    },
+    {
+        "id": "KCG-P-64417",
+        "name": "鼓山區公有地下停車場18",
+        "district": "鼓山區",
+        "type": "地下停車場",
+        "total_spots": 86,
+        "available_spots": 16,
+        "charge_info": "每小時 40 元"
+    },
+    {
+        "id": "KCG-P-92077",
+        "name": "鼓山區公有立體停車場19",
+        "district": "鼓山區",
+        "type": "立體停車場",
+        "total_spots": 86,
+        "available_spots": 57,
+        "charge_info": "每小時 20 元"
+    },
+    {
+        "id": "KCG-P-26029",
+        "name": "鼓山區公有平面停車場20",
+        "district": "鼓山區",
+        "type": "平面停車場",
+        "total_spots": 182,
+        "available_spots": 23,
+        "charge_info": "每小時 10 元"
+    },
+    {
+        "id": "KCG-P-10639",
+        "name": "鼓山區公有立體停車場21",
+        "district": "鼓山區",
+        "type": "立體停車場",
+        "total_spots": 85,
+        "available_spots": 7,
+        "charge_info": "每小時 20 元"
+    },
+    {
+        "id": "KCG-P-99503",
+        "name": "鼓山區公有地下停車場22",
+        "district": "鼓山區",
+        "type": "地下停車場",
+        "total_spots": 168,
+        "available_spots": 15,
+        "charge_info": "每小時 10 元"
+    },
+    {
+        "id": "KCG-P-77989",
+        "name": "鼓山區公有立體停車場23",
+        "district": "鼓山區",
+        "type": "立體停車場",
+        "total_spots": 79,
+        "available_spots": 13,
+        "charge_info": "每小時 20 元"
+    },
+    {
+        "id": "KCG-P-66948",
+        "name": "鼓山區公有立體停車場24",
+        "district": "鼓山區",
+        "type": "立體停車場",
+        "total_spots": 265,
+        "available_spots": 179,
+        "charge_info": "每小時 40 元"
+    },
+    {
+        "id": "KCG-P-74181",
+        "name": "鼓山區公有立體停車場25",
+        "district": "鼓山區",
+        "type": "立體停車場",
+        "total_spots": 187,
+        "available_spots": 51,
+        "charge_info": "每小時 40 元"
+    },
+    {
+        "id": "KCG-P-75826",
+        "name": "鼓山區公有立體停車場26",
+        "district": "鼓山區",
+        "type": "立體停車場",
+        "total_spots": 124,
+        "available_spots": 54,
+        "charge_info": "每小時 10 元"
+    },
+    {
+        "id": "KCG-P-69696",
+        "name": "鼓山區公有平面停車場27",
+        "district": "鼓山區",
+        "type": "平面停車場",
+        "total_spots": 191,
+        "available_spots": 80,
+        "charge_info": "每小時 20 元"
+    },
+    {
+        "id": "KCG-P-14402",
+        "name": "鼓山區公有平面停車場28",
+        "district": "鼓山區",
+        "type": "平面停車場",
+        "total_spots": 183,
+        "available_spots": 167,
+        "charge_info": "每小時 40 元"
+    },
+    {
+        "id": "KCG-P-92003",
+        "name": "新興區公有地下停車場1",
+        "district": "新興區",
+        "type": "地下停車場",
+        "total_spots": 229,
+        "available_spots": 172,
+        "charge_info": "每小時 20 元"
+    },
+    {
+        "id": "KCG-P-51515",
+        "name": "新興區公有地下停車場2",
+        "district": "新興區",
+        "type": "地下停車場",
+        "total_spots": 69,
+        "available_spots": 25,
+        "charge_info": "每小時 20 元"
+    },
+    {
+        "id": "KCG-P-14400",
+        "name": "新興區公有立體停車場3",
+        "district": "新興區",
+        "type": "立體停車場",
+        "total_spots": 133,
+        "available_spots": 24,
+        "charge_info": "每小時 20 元"
+    },
+    {
+        "id": "KCG-P-83234",
+        "name": "新興區公有平面停車場4",
+        "district": "新興區",
+        "type": "平面停車場",
+        "total_spots": 255,
+        "available_spots": 197,
+        "charge_info": "每小時 30 元"
+    },
+    {
+        "id": "KCG-P-52061",
+        "name": "新興區公有平面停車場5",
+        "district": "新興區",
+        "type": "平面停車場",
+        "total_spots": 188,
+        "available_spots": 68,
+        "charge_info": "每小時 20 元"
+    },
+    {
+        "id": "KCG-P-34834",
+        "name": "新興區公有地下停車場6",
+        "district": "新興區",
+        "type": "地下停車場",
+        "total_spots": 55,
+        "available_spots": 14,
+        "charge_info": "每小時 40 元"
+    },
+    {
+        "id": "KCG-P-53523",
+        "name": "新興區公有立體停車場7",
+        "district": "新興區",
+        "type": "立體停車場",
+        "total_spots": 141,
+        "available_spots": 96,
+        "charge_info": "每小時 30 元"
+    },
+    {
+        "id": "KCG-P-42865",
+        "name": "新興區公有立體停車場8",
+        "district": "新興區",
+        "type": "立體停車場",
+        "total_spots": 162,
+        "available_spots": 35,
+        "charge_info": "每小時 10 元"
+    },
+    {
+        "id": "KCG-P-68612",
+        "name": "新興區公有立體停車場9",
+        "district": "新興區",
+        "type": "立體停車場",
+        "total_spots": 228,
+        "available_spots": 40,
+        "charge_info": "每小時 20 元"
+    },
+    {
+        "id": "KCG-P-14039",
+        "name": "新興區公有立體停車場10",
+        "district": "新興區",
+        "type": "立體停車場",
+        "total_spots": 70,
+        "available_spots": 34,
+        "charge_info": "每小時 20 元"
+    },
+    {
+        "id": "KCG-P-45261",
+        "name": "新興區公有平面停車場11",
+        "district": "新興區",
+        "type": "平面停車場",
+        "total_spots": 270,
+        "available_spots": 161,
+        "charge_info": "每小時 20 元"
+    },
+    {
+        "id": "KCG-P-56432",
+        "name": "新興區公有立體停車場12",
+        "district": "新興區",
+        "type": "立體停車場",
+        "total_spots": 220,
+        "available_spots": 152,
+        "charge_info": "每小時 20 元"
+    },
+    {
+        "id": "KCG-P-88231",
+        "name": "新興區公有立體停車場13",
+        "district": "新興區",
+        "type": "立體停車場",
+        "total_spots": 196,
+        "available_spots": 185,
+        "charge_info": "每小時 10 元"
+    },
+    {
+        "id": "KCG-P-60132",
+        "name": "新興區公有地下停車場14",
+        "district": "新興區",
+        "type": "地下停車場",
+        "total_spots": 222,
+        "available_spots": 148,
+        "charge_info": "每小時 10 元"
+    },
+    {
+        "id": "KCG-P-85252",
+        "name": "新興區公有地下停車場15",
+        "district": "新興區",
+        "type": "地下停車場",
+        "total_spots": 172,
+        "available_spots": 125,
+        "charge_info": "每小時 20 元"
+    },
+    {
+        "id": "KCG-P-19361",
+        "name": "新興區公有立體停車場16",
+        "district": "新興區",
+        "type": "立體停車場",
+        "total_spots": 32,
+        "available_spots": 11,
+        "charge_info": "每小時 20 元"
+    },
+    {
+        "id": "KCG-P-51078",
+        "name": "新興區公有立體停車場17",
+        "district": "新興區",
+        "type": "立體停車場",
+        "total_spots": 215,
+        "available_spots": 112,
+        "charge_info": "每小時 40 元"
+    },
+    {
+        "id": "KCG-P-84438",
+        "name": "新興區公有地下停車場18",
+        "district": "新興區",
+        "type": "地下停車場",
+        "total_spots": 298,
+        "available_spots": 157,
+        "charge_info": "每小時 20 元"
+    },
+    {
+        "id": "KCG-P-17587",
+        "name": "新興區公有平面停車場19",
+        "district": "新興區",
+        "type": "平面停車場",
+        "total_spots": 226,
+        "available_spots": 214,
+        "charge_info": "每小時 20 元"
+    },
+    {
+        "id": "KCG-P-11568",
+        "name": "新興區公有地下停車場20",
+        "district": "新興區",
+        "type": "地下停車場",
+        "total_spots": 262,
+        "available_spots": 141,
+        "charge_info": "每小時 30 元"
+    },
+    {
+        "id": "KCG-P-62154",
+        "name": "新興區公有立體停車場21",
+        "district": "新興區",
+        "type": "立體停車場",
+        "total_spots": 37,
+        "available_spots": 22,
+        "charge_info": "每小時 30 元"
+    },
+    {
+        "id": "KCG-P-14237",
+        "name": "新興區公有平面停車場22",
+        "district": "新興區",
+        "type": "平面停車場",
+        "total_spots": 198,
+        "available_spots": 21,
+        "charge_info": "每小時 30 元"
+    },
+    {
+        "id": "KCG-P-51587",
+        "name": "新興區公有地下停車場23",
+        "district": "新興區",
+        "type": "地下停車場",
+        "total_spots": 207,
+        "available_spots": 167,
+        "charge_info": "每小時 30 元"
+    },
+    {
+        "id": "KCG-P-35547",
+        "name": "新興區公有地下停車場24",
+        "district": "新興區",
+        "type": "地下停車場",
+        "total_spots": 42,
+        "available_spots": 0,
+        "charge_info": "每小時 30 元"
+    },
+    {
+        "id": "KCG-P-83225",
+        "name": "新興區公有地下停車場25",
+        "district": "新興區",
+        "type": "地下停車場",
+        "total_spots": 193,
+        "available_spots": 73,
+        "charge_info": "每小時 20 元"
+    },
+    {
+        "id": "KCG-P-23037",
+        "name": "新興區公有地下停車場26",
+        "district": "新興區",
+        "type": "地下停車場",
+        "total_spots": 153,
+        "available_spots": 75,
+        "charge_info": "每小時 20 元"
+    },
+    {
+        "id": "KCG-P-81903",
+        "name": "新興區公有平面停車場27",
+        "district": "新興區",
+        "type": "平面停車場",
+        "total_spots": 92,
+        "available_spots": 12,
+        "charge_info": "每小時 10 元"
+    },
+    {
+        "id": "KCG-P-80100",
+        "name": "新興區公有立體停車場28",
+        "district": "新興區",
+        "type": "立體停車場",
+        "total_spots": 88,
+        "available_spots": 2,
+        "charge_info": "每小時 10 元"
+    },
+    {
+        "id": "KCG-P-35462",
+        "name": "新興區公有地下停車場29",
+        "district": "新興區",
+        "type": "地下停車場",
+        "total_spots": 60,
+        "available_spots": 50,
+        "charge_info": "每小時 10 元"
+    },
+    {
+        "id": "KCG-P-60641",
+        "name": "新興區公有平面停車場30",
+        "district": "新興區",
+        "type": "平面停車場",
+        "total_spots": 221,
+        "available_spots": 53,
+        "charge_info": "每小時 10 元"
+    },
+    {
+        "id": "KCG-P-87024",
+        "name": "楠梓區公有立體停車場1",
+        "district": "楠梓區",
+        "type": "立體停車場",
+        "total_spots": 234,
+        "available_spots": 74,
+        "charge_info": "每小時 40 元"
+    },
+    {
+        "id": "KCG-P-55884",
+        "name": "楠梓區公有平面停車場2",
+        "district": "楠梓區",
+        "type": "平面停車場",
+        "total_spots": 167,
+        "available_spots": 65,
+        "charge_info": "每小時 40 元"
+    },
+    {
+        "id": "KCG-P-72092",
+        "name": "楠梓區公有立體停車場3",
+        "district": "楠梓區",
+        "type": "立體停車場",
+        "total_spots": 222,
+        "available_spots": 12,
+        "charge_info": "每小時 10 元"
+    },
+    {
+        "id": "KCG-P-37729",
+        "name": "楠梓區公有地下停車場4",
+        "district": "楠梓區",
+        "type": "地下停車場",
+        "total_spots": 118,
+        "available_spots": 42,
+        "charge_info": "每小時 40 元"
+    },
+    {
+        "id": "KCG-P-60736",
+        "name": "楠梓區公有地下停車場5",
+        "district": "楠梓區",
+        "type": "地下停車場",
+        "total_spots": 181,
+        "available_spots": 167,
+        "charge_info": "每小時 40 元"
+    },
+    {
+        "id": "KCG-P-11415",
+        "name": "楠梓區公有平面停車場6",
+        "district": "楠梓區",
+        "type": "平面停車場",
+        "total_spots": 151,
+        "available_spots": 151,
+        "charge_info": "每小時 30 元"
+    },
+    {
+        "id": "KCG-P-63400",
+        "name": "楠梓區公有平面停車場7",
+        "district": "楠梓區",
+        "type": "平面停車場",
+        "total_spots": 207,
+        "available_spots": 55,
+        "charge_info": "每小時 40 元"
+    },
+    {
+        "id": "KCG-P-97320",
+        "name": "楠梓區公有立體停車場8",
+        "district": "楠梓區",
+        "type": "立體停車場",
+        "total_spots": 141,
+        "available_spots": 90,
+        "charge_info": "每小時 20 元"
+    },
+    {
+        "id": "KCG-P-65033",
+        "name": "楠梓區公有地下停車場9",
+        "district": "楠梓區",
+        "type": "地下停車場",
+        "total_spots": 75,
+        "available_spots": 73,
+        "charge_info": "每小時 10 元"
+    },
+    {
+        "id": "KCG-P-28937",
+        "name": "楠梓區公有立體停車場10",
+        "district": "楠梓區",
+        "type": "立體停車場",
+        "total_spots": 195,
+        "available_spots": 61,
+        "charge_info": "每小時 30 元"
+    },
+    {
+        "id": "KCG-P-99311",
+        "name": "楠梓區公有平面停車場11",
+        "district": "楠梓區",
+        "type": "平面停車場",
+        "total_spots": 101,
+        "available_spots": 98,
+        "charge_info": "每小時 30 元"
+    },
+    {
+        "id": "KCG-P-51211",
+        "name": "楠梓區公有立體停車場12",
+        "district": "楠梓區",
+        "type": "立體停車場",
+        "total_spots": 111,
+        "available_spots": 7,
+        "charge_info": "每小時 40 元"
+    },
+    {
+        "id": "KCG-P-48346",
+        "name": "楠梓區公有立體停車場13",
+        "district": "楠梓區",
+        "type": "立體停車場",
+        "total_spots": 239,
+        "available_spots": 92,
+        "charge_info": "每小時 40 元"
+    },
+    {
+        "id": "KCG-P-57881",
+        "name": "楠梓區公有地下停車場14",
+        "district": "楠梓區",
+        "type": "地下停車場",
+        "total_spots": 165,
+        "available_spots": 132,
+        "charge_info": "每小時 20 元"
+    },
+    {
+        "id": "KCG-P-83154",
+        "name": "楠梓區公有地下停車場15",
+        "district": "楠梓區",
+        "type": "地下停車場",
+        "total_spots": 219,
+        "available_spots": 42,
+        "charge_info": "每小時 10 元"
+    },
+    {
+        "id": "KCG-P-39020",
+        "name": "楠梓區公有平面停車場16",
+        "district": "楠梓區",
+        "type": "平面停車場",
+        "total_spots": 57,
+        "available_spots": 50,
+        "charge_info": "每小時 20 元"
+    },
+    {
+        "id": "KCG-P-27176",
+        "name": "楠梓區公有地下停車場17",
+        "district": "楠梓區",
+        "type": "地下停車場",
+        "total_spots": 105,
+        "available_spots": 90,
+        "charge_info": "每小時 10 元"
+    },
+    {
+        "id": "KCG-P-71123",
+        "name": "楠梓區公有地下停車場18",
+        "district": "楠梓區",
+        "type": "地下停車場",
+        "total_spots": 129,
+        "available_spots": 103,
+        "charge_info": "每小時 30 元"
+    },
+    {
+        "id": "KCG-P-54836",
+        "name": "楠梓區公有立體停車場19",
+        "district": "楠梓區",
+        "type": "立體停車場",
+        "total_spots": 46,
+        "available_spots": 21,
+        "charge_info": "每小時 30 元"
+    },
+    {
+        "id": "KCG-P-67235",
+        "name": "小港區公有立體停車場1",
+        "district": "小港區",
+        "type": "立體停車場",
+        "total_spots": 116,
+        "available_spots": 38,
+        "charge_info": "每小時 20 元"
+    },
+    {
+        "id": "KCG-P-89422",
+        "name": "小港區公有地下停車場2",
+        "district": "小港區",
+        "type": "地下停車場",
+        "total_spots": 162,
+        "available_spots": 36,
+        "charge_info": "每小時 30 元"
+    },
+    {
+        "id": "KCG-P-76231",
+        "name": "小港區公有地下停車場3",
+        "district": "小港區",
+        "type": "地下停車場",
+        "total_spots": 138,
+        "available_spots": 78,
+        "charge_info": "每小時 30 元"
+    },
+    {
+        "id": "KCG-P-94610",
+        "name": "小港區公有立體停車場4",
+        "district": "小港區",
+        "type": "立體停車場",
+        "total_spots": 250,
+        "available_spots": 153,
+        "charge_info": "每小時 30 元"
+    },
+    {
+        "id": "KCG-P-26349",
+        "name": "小港區公有地下停車場5",
+        "district": "小港區",
+        "type": "地下停車場",
+        "total_spots": 159,
+        "available_spots": 71,
+        "charge_info": "每小時 30 元"
+    },
+    {
+        "id": "KCG-P-21710",
+        "name": "小港區公有地下停車場6",
+        "district": "小港區",
+        "type": "地下停車場",
+        "total_spots": 93,
+        "available_spots": 42,
+        "charge_info": "每小時 30 元"
+    },
+    {
+        "id": "KCG-P-38451",
+        "name": "小港區公有平面停車場7",
+        "district": "小港區",
+        "type": "平面停車場",
+        "total_spots": 34,
+        "available_spots": 15,
+        "charge_info": "每小時 20 元"
+    },
+    {
+        "id": "KCG-P-79918",
+        "name": "小港區公有立體停車場8",
+        "district": "小港區",
+        "type": "立體停車場",
+        "total_spots": 133,
+        "available_spots": 115,
+        "charge_info": "每小時 10 元"
+    },
+    {
+        "id": "KCG-P-64352",
+        "name": "小港區公有平面停車場9",
+        "district": "小港區",
+        "type": "平面停車場",
+        "total_spots": 72,
+        "available_spots": 60,
+        "charge_info": "每小時 20 元"
+    },
+    {
+        "id": "KCG-P-85924",
+        "name": "小港區公有立體停車場10",
+        "district": "小港區",
+        "type": "立體停車場",
+        "total_spots": 117,
+        "available_spots": 59,
+        "charge_info": "每小時 30 元"
+    },
+    {
+        "id": "KCG-P-77118",
+        "name": "小港區公有地下停車場11",
+        "district": "小港區",
+        "type": "地下停車場",
+        "total_spots": 281,
+        "available_spots": 119,
+        "charge_info": "每小時 30 元"
+    },
+    {
+        "id": "KCG-P-34751",
+        "name": "小港區公有地下停車場12",
+        "district": "小港區",
+        "type": "地下停車場",
+        "total_spots": 66,
+        "available_spots": 64,
+        "charge_info": "每小時 20 元"
+    },
+    {
+        "id": "KCG-P-52626",
+        "name": "小港區公有平面停車場13",
+        "district": "小港區",
+        "type": "平面停車場",
+        "total_spots": 231,
+        "available_spots": 94,
+        "charge_info": "每小時 30 元"
+    },
+    {
+        "id": "KCG-P-18332",
+        "name": "小港區公有平面停車場14",
+        "district": "小港區",
+        "type": "平面停車場",
+        "total_spots": 291,
+        "available_spots": 88,
+        "charge_info": "每小時 40 元"
+    },
+    {
+        "id": "KCG-P-47196",
+        "name": "小港區公有平面停車場15",
+        "district": "小港區",
+        "type": "平面停車場",
+        "total_spots": 114,
+        "available_spots": 48,
+        "charge_info": "每小時 30 元"
+    },
+    {
+        "id": "KCG-P-41735",
+        "name": "小港區公有平面停車場16",
+        "district": "小港區",
+        "type": "平面停車場",
+        "total_spots": 294,
+        "available_spots": 102,
+        "charge_info": "每小時 30 元"
+    },
+    {
+        "id": "KCG-P-62468",
+        "name": "小港區公有地下停車場17",
+        "district": "小港區",
+        "type": "地下停車場",
+        "total_spots": 159,
+        "available_spots": 53,
+        "charge_info": "每小時 40 元"
+    },
+    {
+        "id": "KCG-P-17242",
+        "name": "小港區公有地下停車場18",
+        "district": "小港區",
+        "type": "地下停車場",
+        "total_spots": 201,
+        "available_spots": 135,
+        "charge_info": "每小時 10 元"
+    },
+    {
+        "id": "KCG-P-55895",
+        "name": "小港區公有平面停車場19",
+        "district": "小港區",
+        "type": "平面停車場",
+        "total_spots": 228,
+        "available_spots": 178,
+        "charge_info": "每小時 10 元"
+    },
+    {
+        "id": "KCG-P-76647",
+        "name": "小港區公有立體停車場20",
+        "district": "小港區",
+        "type": "立體停車場",
+        "total_spots": 283,
+        "available_spots": 23,
+        "charge_info": "每小時 40 元"
+    },
+    {
+        "id": "KCG-P-98967",
+        "name": "小港區公有平面停車場21",
+        "district": "小港區",
+        "type": "平面停車場",
+        "total_spots": 190,
+        "available_spots": 119,
+        "charge_info": "每小時 30 元"
+    },
+    {
+        "id": "KCG-P-64649",
+        "name": "小港區公有立體停車場22",
+        "district": "小港區",
+        "type": "立體停車場",
+        "total_spots": 126,
+        "available_spots": 45,
+        "charge_info": "每小時 20 元"
+    },
+    {
+        "id": "KCG-P-87171",
+        "name": "小港區公有地下停車場23",
+        "district": "小港區",
+        "type": "地下停車場",
+        "total_spots": 279,
+        "available_spots": 71,
+        "charge_info": "每小時 40 元"
+    },
+    {
+        "id": "KCG-P-37719",
+        "name": "小港區公有立體停車場24",
+        "district": "小港區",
+        "type": "立體停車場",
+        "total_spots": 262,
+        "available_spots": 68,
+        "charge_info": "每小時 30 元"
+    },
+    {
+        "id": "KCG-P-63011",
+        "name": "前金區公有立體停車場1",
+        "district": "前金區",
+        "type": "立體停車場",
+        "total_spots": 115,
+        "available_spots": 110,
+        "charge_info": "每小時 30 元"
+    },
+    {
+        "id": "KCG-P-76103",
+        "name": "前金區公有立體停車場2",
+        "district": "前金區",
+        "type": "立體停車場",
+        "total_spots": 295,
+        "available_spots": 290,
+        "charge_info": "每小時 10 元"
+    },
+    {
+        "id": "KCG-P-57007",
+        "name": "前金區公有地下停車場3",
+        "district": "前金區",
+        "type": "地下停車場",
+        "total_spots": 116,
+        "available_spots": 52,
+        "charge_info": "每小時 20 元"
+    },
+    {
+        "id": "KCG-P-57805",
+        "name": "前金區公有立體停車場4",
+        "district": "前金區",
+        "type": "立體停車場",
+        "total_spots": 175,
+        "available_spots": 167,
+        "charge_info": "每小時 10 元"
+    },
+    {
+        "id": "KCG-P-42444",
+        "name": "前金區公有地下停車場5",
+        "district": "前金區",
+        "type": "地下停車場",
+        "total_spots": 231,
+        "available_spots": 23,
+        "charge_info": "每小時 30 元"
+    },
+    {
+        "id": "KCG-P-11200",
+        "name": "前金區公有平面停車場6",
+        "district": "前金區",
+        "type": "平面停車場",
+        "total_spots": 188,
+        "available_spots": 167,
+        "charge_info": "每小時 20 元"
+    },
+    {
+        "id": "KCG-P-67247",
+        "name": "前金區公有立體停車場7",
+        "district": "前金區",
+        "type": "立體停車場",
+        "total_spots": 81,
+        "available_spots": 75,
+        "charge_info": "每小時 20 元"
+    },
+    {
+        "id": "KCG-P-86872",
+        "name": "前金區公有立體停車場8",
+        "district": "前金區",
+        "type": "立體停車場",
+        "total_spots": 199,
+        "available_spots": 96,
+        "charge_info": "每小時 30 元"
+    },
+    {
+        "id": "KCG-P-23721",
+        "name": "前金區公有平面停車場9",
+        "district": "前金區",
+        "type": "平面停車場",
+        "total_spots": 182,
+        "available_spots": 87,
+        "charge_info": "每小時 40 元"
+    },
+    {
+        "id": "KCG-P-21982",
+        "name": "前金區公有地下停車場10",
+        "district": "前金區",
+        "type": "地下停車場",
+        "total_spots": 164,
+        "available_spots": 87,
+        "charge_info": "每小時 40 元"
+    },
+    {
+        "id": "KCG-P-20302",
+        "name": "前金區公有地下停車場11",
+        "district": "前金區",
+        "type": "地下停車場",
+        "total_spots": 127,
+        "available_spots": 53,
+        "charge_info": "每小時 10 元"
+    },
+    {
+        "id": "KCG-P-95270",
+        "name": "前金區公有地下停車場12",
+        "district": "前金區",
+        "type": "地下停車場",
+        "total_spots": 151,
+        "available_spots": 94,
+        "charge_info": "每小時 10 元"
+    },
+    {
+        "id": "KCG-P-28270",
+        "name": "前金區公有平面停車場13",
+        "district": "前金區",
+        "type": "平面停車場",
+        "total_spots": 282,
+        "available_spots": 240,
+        "charge_info": "每小時 30 元"
+    },
+    {
+        "id": "KCG-P-43502",
+        "name": "前金區公有立體停車場14",
+        "district": "前金區",
+        "type": "立體停車場",
+        "total_spots": 277,
+        "available_spots": 82,
+        "charge_info": "每小時 40 元"
+    },
+    {
+        "id": "KCG-P-59615",
+        "name": "前金區公有平面停車場15",
+        "district": "前金區",
+        "type": "平面停車場",
+        "total_spots": 151,
+        "available_spots": 56,
+        "charge_info": "每小時 10 元"
+    },
+    {
+        "id": "KCG-P-49883",
+        "name": "前金區公有立體停車場16",
+        "district": "前金區",
+        "type": "立體停車場",
+        "total_spots": 87,
+        "available_spots": 0,
+        "charge_info": "每小時 30 元"
+    },
+    {
+        "id": "KCG-P-59964",
+        "name": "前金區公有地下停車場17",
+        "district": "前金區",
+        "type": "地下停車場",
+        "total_spots": 111,
+        "available_spots": 73,
+        "charge_info": "每小時 20 元"
+    },
+    {
+        "id": "KCG-P-41622",
+        "name": "鹽埕區公有地下停車場1",
+        "district": "鹽埕區",
+        "type": "地下停車場",
+        "total_spots": 51,
+        "available_spots": 36,
+        "charge_info": "每小時 10 元"
+    },
+    {
+        "id": "KCG-P-22000",
+        "name": "鹽埕區公有平面停車場2",
+        "district": "鹽埕區",
+        "type": "平面停車場",
+        "total_spots": 101,
+        "available_spots": 94,
+        "charge_info": "每小時 10 元"
+    },
+    {
+        "id": "KCG-P-25941",
+        "name": "鹽埕區公有立體停車場3",
+        "district": "鹽埕區",
+        "type": "立體停車場",
+        "total_spots": 94,
+        "available_spots": 82,
+        "charge_info": "每小時 10 元"
+    },
+    {
+        "id": "KCG-P-19199",
+        "name": "鹽埕區公有平面停車場4",
+        "district": "鹽埕區",
+        "type": "平面停車場",
+        "total_spots": 264,
+        "available_spots": 231,
+        "charge_info": "每小時 10 元"
+    },
+    {
+        "id": "KCG-P-86381",
+        "name": "鹽埕區公有立體停車場5",
+        "district": "鹽埕區",
+        "type": "立體停車場",
+        "total_spots": 189,
+        "available_spots": 138,
+        "charge_info": "每小時 20 元"
+    },
+    {
+        "id": "KCG-P-81571",
+        "name": "鹽埕區公有平面停車場6",
+        "district": "鹽埕區",
+        "type": "平面停車場",
+        "total_spots": 54,
+        "available_spots": 4,
+        "charge_info": "每小時 10 元"
+    },
+    {
+        "id": "KCG-P-71108",
+        "name": "鹽埕區公有地下停車場7",
+        "district": "鹽埕區",
+        "type": "地下停車場",
+        "total_spots": 171,
+        "available_spots": 26,
+        "charge_info": "每小時 10 元"
+    },
+    {
+        "id": "KCG-P-57582",
+        "name": "鹽埕區公有立體停車場8",
+        "district": "鹽埕區",
+        "type": "立體停車場",
+        "total_spots": 202,
+        "available_spots": 4,
+        "charge_info": "每小時 30 元"
+    },
+    {
+        "id": "KCG-P-44704",
+        "name": "鹽埕區公有平面停車場9",
+        "district": "鹽埕區",
+        "type": "平面停車場",
+        "total_spots": 111,
+        "available_spots": 63,
+        "charge_info": "每小時 10 元"
+    },
+    {
+        "id": "KCG-P-68756",
+        "name": "鹽埕區公有立體停車場10",
+        "district": "鹽埕區",
+        "type": "立體停車場",
+        "total_spots": 259,
+        "available_spots": 17,
+        "charge_info": "每小時 40 元"
+    },
+    {
+        "id": "KCG-P-89024",
+        "name": "鹽埕區公有平面停車場11",
+        "district": "鹽埕區",
+        "type": "平面停車場",
+        "total_spots": 270,
+        "available_spots": 7,
+        "charge_info": "每小時 20 元"
+    },
+    {
+        "id": "KCG-P-99188",
+        "name": "鹽埕區公有平面停車場12",
+        "district": "鹽埕區",
+        "type": "平面停車場",
+        "total_spots": 196,
+        "available_spots": 118,
+        "charge_info": "每小時 20 元"
+    },
+    {
+        "id": "KCG-P-72666",
+        "name": "鹽埕區公有立體停車場13",
+        "district": "鹽埕區",
+        "type": "立體停車場",
+        "total_spots": 223,
+        "available_spots": 152,
+        "charge_info": "每小時 20 元"
+    },
+    {
+        "id": "KCG-P-88484",
+        "name": "鹽埕區公有地下停車場14",
+        "district": "鹽埕區",
+        "type": "地下停車場",
+        "total_spots": 294,
+        "available_spots": 173,
+        "charge_info": "每小時 20 元"
+    },
+    {
+        "id": "KCG-P-71737",
+        "name": "鹽埕區公有平面停車場15",
+        "district": "鹽埕區",
+        "type": "平面停車場",
+        "total_spots": 127,
+        "available_spots": 65,
+        "charge_info": "每小時 30 元"
+    },
+    {
+        "id": "KCG-P-28890",
+        "name": "鹽埕區公有立體停車場16",
+        "district": "鹽埕區",
+        "type": "立體停車場",
+        "total_spots": 157,
+        "available_spots": 106,
+        "charge_info": "每小時 10 元"
+    },
+    {
+        "id": "KCG-P-67323",
+        "name": "鹽埕區公有立體停車場17",
+        "district": "鹽埕區",
+        "type": "立體停車場",
+        "total_spots": 124,
+        "available_spots": 107,
+        "charge_info": "每小時 30 元"
+    },
+    {
+        "id": "KCG-P-65116",
+        "name": "鹽埕區公有地下停車場18",
+        "district": "鹽埕區",
+        "type": "地下停車場",
+        "total_spots": 53,
+        "available_spots": 18,
+        "charge_info": "每小時 20 元"
+    },
+    {
+        "id": "KCG-P-59652",
+        "name": "鹽埕區公有平面停車場19",
+        "district": "鹽埕區",
+        "type": "平面停車場",
+        "total_spots": 233,
+        "available_spots": 230,
+        "charge_info": "每小時 40 元"
+    },
+    {
+        "id": "KCG-P-31760",
+        "name": "鹽埕區公有立體停車場20",
+        "district": "鹽埕區",
+        "type": "立體停車場",
+        "total_spots": 153,
+        "available_spots": 37,
+        "charge_info": "每小時 40 元"
+    },
+    {
+        "id": "KCG-P-86733",
+        "name": "鹽埕區公有立體停車場21",
+        "district": "鹽埕區",
+        "type": "立體停車場",
+        "total_spots": 88,
+        "available_spots": 4,
+        "charge_info": "每小時 20 元"
+    },
+    {
+        "id": "KCG-P-78357",
+        "name": "鹽埕區公有平面停車場22",
+        "district": "鹽埕區",
+        "type": "平面停車場",
+        "total_spots": 104,
+        "available_spots": 36,
+        "charge_info": "每小時 20 元"
+    },
+    {
+        "id": "KCG-P-21726",
+        "name": "鹽埕區公有平面停車場23",
+        "district": "鹽埕區",
+        "type": "平面停車場",
+        "total_spots": 191,
+        "available_spots": 92,
+        "charge_info": "每小時 20 元"
+    },
+    {
+        "id": "KCG-P-29173",
+        "name": "鹽埕區公有立體停車場24",
+        "district": "鹽埕區",
+        "type": "立體停車場",
+        "total_spots": 54,
+        "available_spots": 2,
+        "charge_info": "每小時 10 元"
+    },
+    {
+        "id": "KCG-P-26365",
+        "name": "大寮區公有地下停車場1",
+        "district": "大寮區",
+        "type": "地下停車場",
+        "total_spots": 277,
+        "available_spots": 242,
+        "charge_info": "每小時 10 元"
+    },
+    {
+        "id": "KCG-P-59410",
+        "name": "大寮區公有立體停車場2",
+        "district": "大寮區",
+        "type": "立體停車場",
+        "total_spots": 209,
+        "available_spots": 194,
+        "charge_info": "每小時 40 元"
+    },
+    {
+        "id": "KCG-P-57417",
+        "name": "大寮區公有平面停車場3",
+        "district": "大寮區",
+        "type": "平面停車場",
+        "total_spots": 56,
+        "available_spots": 42,
+        "charge_info": "每小時 30 元"
+    },
+    {
+        "id": "KCG-P-33716",
+        "name": "大寮區公有地下停車場4",
+        "district": "大寮區",
+        "type": "地下停車場",
+        "total_spots": 160,
+        "available_spots": 107,
+        "charge_info": "每小時 10 元"
+    },
+    {
+        "id": "KCG-P-32055",
+        "name": "大寮區公有平面停車場5",
+        "district": "大寮區",
+        "type": "平面停車場",
+        "total_spots": 122,
+        "available_spots": 74,
+        "charge_info": "每小時 10 元"
+    },
+    {
+        "id": "KCG-P-50697",
+        "name": "大寮區公有平面停車場6",
+        "district": "大寮區",
+        "type": "平面停車場",
+        "total_spots": 104,
+        "available_spots": 24,
+        "charge_info": "每小時 20 元"
+    },
+    {
+        "id": "KCG-P-78839",
+        "name": "大寮區公有地下停車場7",
+        "district": "大寮區",
+        "type": "地下停車場",
+        "total_spots": 91,
+        "available_spots": 36,
+        "charge_info": "每小時 30 元"
+    },
+    {
+        "id": "KCG-P-92716",
+        "name": "大寮區公有立體停車場8",
+        "district": "大寮區",
+        "type": "立體停車場",
+        "total_spots": 286,
+        "available_spots": 92,
+        "charge_info": "每小時 20 元"
+    },
+    {
+        "id": "KCG-P-34848",
+        "name": "大寮區公有地下停車場9",
+        "district": "大寮區",
+        "type": "地下停車場",
+        "total_spots": 240,
+        "available_spots": 88,
+        "charge_info": "每小時 30 元"
+    },
+    {
+        "id": "KCG-P-26946",
+        "name": "大寮區公有地下停車場10",
+        "district": "大寮區",
+        "type": "地下停車場",
+        "total_spots": 178,
+        "available_spots": 161,
+        "charge_info": "每小時 40 元"
+    },
+    {
+        "id": "KCG-P-54990",
+        "name": "大寮區公有地下停車場11",
+        "district": "大寮區",
+        "type": "地下停車場",
+        "total_spots": 38,
+        "available_spots": 21,
+        "charge_info": "每小時 40 元"
+    },
+    {
+        "id": "KCG-P-57171",
+        "name": "大寮區公有平面停車場12",
+        "district": "大寮區",
+        "type": "平面停車場",
+        "total_spots": 225,
+        "available_spots": 153,
+        "charge_info": "每小時 40 元"
+    },
+    {
+        "id": "KCG-P-84098",
+        "name": "大寮區公有地下停車場13",
+        "district": "大寮區",
+        "type": "地下停車場",
+        "total_spots": 240,
+        "available_spots": 194,
+        "charge_info": "每小時 40 元"
+    },
+    {
+        "id": "KCG-P-50002",
+        "name": "岡山區公有平面停車場1",
+        "district": "岡山區",
+        "type": "平面停車場",
+        "total_spots": 216,
+        "available_spots": 118,
+        "charge_info": "每小時 20 元"
+    },
+    {
+        "id": "KCG-P-69735",
+        "name": "岡山區公有地下停車場2",
+        "district": "岡山區",
+        "type": "地下停車場",
+        "total_spots": 286,
+        "available_spots": 203,
+        "charge_info": "每小時 10 元"
+    },
+    {
+        "id": "KCG-P-46558",
+        "name": "岡山區公有平面停車場3",
+        "district": "岡山區",
+        "type": "平面停車場",
+        "total_spots": 174,
+        "available_spots": 160,
+        "charge_info": "每小時 20 元"
+    },
+    {
+        "id": "KCG-P-23785",
+        "name": "岡山區公有地下停車場4",
+        "district": "岡山區",
+        "type": "地下停車場",
+        "total_spots": 51,
+        "available_spots": 13,
+        "charge_info": "每小時 10 元"
+    },
+    {
+        "id": "KCG-P-16524",
+        "name": "岡山區公有平面停車場5",
+        "district": "岡山區",
+        "type": "平面停車場",
+        "total_spots": 75,
+        "available_spots": 65,
+        "charge_info": "每小時 10 元"
+    },
+    {
+        "id": "KCG-P-48282",
+        "name": "岡山區公有平面停車場6",
+        "district": "岡山區",
+        "type": "平面停車場",
+        "total_spots": 122,
+        "available_spots": 33,
+        "charge_info": "每小時 20 元"
+    },
+    {
+        "id": "KCG-P-91814",
+        "name": "仁武區公有立體停車場1",
+        "district": "仁武區",
+        "type": "立體停車場",
+        "total_spots": 54,
+        "available_spots": 2,
+        "charge_info": "每小時 20 元"
+    },
+    {
+        "id": "KCG-P-82467",
+        "name": "仁武區公有平面停車場2",
+        "district": "仁武區",
+        "type": "平面停車場",
+        "total_spots": 86,
+        "available_spots": 47,
+        "charge_info": "每小時 20 元"
+    },
+    {
+        "id": "KCG-P-68602",
+        "name": "仁武區公有平面停車場3",
+        "district": "仁武區",
+        "type": "平面停車場",
+        "total_spots": 205,
+        "available_spots": 86,
+        "charge_info": "每小時 30 元"
+    },
+    {
+        "id": "KCG-P-48786",
+        "name": "仁武區公有地下停車場4",
+        "district": "仁武區",
+        "type": "地下停車場",
+        "total_spots": 223,
+        "available_spots": 164,
+        "charge_info": "每小時 30 元"
+    },
+    {
+        "id": "KCG-P-44636",
+        "name": "仁武區公有地下停車場5",
+        "district": "仁武區",
+        "type": "地下停車場",
+        "total_spots": 228,
+        "available_spots": 205,
+        "charge_info": "每小時 10 元"
+    },
+    {
+        "id": "KCG-P-38261",
+        "name": "仁武區公有地下停車場6",
+        "district": "仁武區",
+        "type": "地下停車場",
+        "total_spots": 59,
+        "available_spots": 46,
+        "charge_info": "每小時 10 元"
+    },
+    {
+        "id": "KCG-P-83417",
+        "name": "仁武區公有地下停車場7",
+        "district": "仁武區",
+        "type": "地下停車場",
+        "total_spots": 55,
+        "available_spots": 48,
+        "charge_info": "每小時 10 元"
+    },
+    {
+        "id": "KCG-P-98742",
+        "name": "仁武區公有立體停車場8",
+        "district": "仁武區",
+        "type": "立體停車場",
+        "total_spots": 242,
+        "available_spots": 118,
+        "charge_info": "每小時 30 元"
+    },
+    {
+        "id": "KCG-P-62415",
+        "name": "仁武區公有地下停車場9",
+        "district": "仁武區",
+        "type": "地下停車場",
+        "total_spots": 179,
+        "available_spots": 84,
+        "charge_info": "每小時 40 元"
+    },
+    {
+        "id": "KCG-P-11655",
+        "name": "仁武區公有平面停車場10",
+        "district": "仁武區",
+        "type": "平面停車場",
+        "total_spots": 259,
+        "available_spots": 163,
+        "charge_info": "每小時 40 元"
+    },
+    {
+        "id": "KCG-P-67539",
+        "name": "橋頭區公有平面停車場1",
+        "district": "橋頭區",
+        "type": "平面停車場",
+        "total_spots": 223,
+        "available_spots": 217,
+        "charge_info": "每小時 40 元"
+    },
+    {
+        "id": "KCG-P-82711",
+        "name": "橋頭區公有立體停車場2",
+        "district": "橋頭區",
+        "type": "立體停車場",
+        "total_spots": 154,
+        "available_spots": 113,
+        "charge_info": "每小時 30 元"
+    },
+    {
+        "id": "KCG-P-82677",
+        "name": "橋頭區公有地下停車場3",
+        "district": "橋頭區",
+        "type": "地下停車場",
+        "total_spots": 204,
+        "available_spots": 122,
+        "charge_info": "每小時 10 元"
+    },
+    {
+        "id": "KCG-P-64252",
+        "name": "橋頭區公有地下停車場4",
+        "district": "橋頭區",
+        "type": "地下停車場",
+        "total_spots": 80,
+        "available_spots": 29,
+        "charge_info": "每小時 30 元"
+    },
+    {
+        "id": "KCG-P-34149",
+        "name": "橋頭區公有立體停車場5",
+        "district": "橋頭區",
+        "type": "立體停車場",
+        "total_spots": 138,
+        "available_spots": 37,
+        "charge_info": "每小時 30 元"
+    },
+    {
+        "id": "KCG-P-52359",
+        "name": "橋頭區公有立體停車場6",
+        "district": "橋頭區",
+        "type": "立體停車場",
+        "total_spots": 52,
+        "available_spots": 27,
+        "charge_info": "每小時 30 元"
+    },
+    {
+        "id": "KCG-P-43101",
+        "name": "橋頭區公有立體停車場7",
+        "district": "橋頭區",
+        "type": "立體停車場",
+        "total_spots": 160,
+        "available_spots": 147,
+        "charge_info": "每小時 20 元"
+    },
+    {
+        "id": "KCG-P-24779",
+        "name": "橋頭區公有地下停車場8",
+        "district": "橋頭區",
+        "type": "地下停車場",
+        "total_spots": 140,
+        "available_spots": 21,
+        "charge_info": "每小時 30 元"
+    },
+    {
+        "id": "KCG-P-40721",
+        "name": "橋頭區公有平面停車場9",
+        "district": "橋頭區",
+        "type": "平面停車場",
+        "total_spots": 232,
+        "available_spots": 211,
+        "charge_info": "每小時 30 元"
+    },
+    {
+        "id": "KCG-P-50751",
+        "name": "橋頭區公有立體停車場10",
+        "district": "橋頭區",
+        "type": "立體停車場",
+        "total_spots": 200,
+        "available_spots": 150,
+        "charge_info": "每小時 40 元"
+    },
+    {
+        "id": "KCG-P-64537",
+        "name": "橋頭區公有地下停車場11",
+        "district": "橋頭區",
+        "type": "地下停車場",
+        "total_spots": 65,
+        "available_spots": 55,
+        "charge_info": "每小時 20 元"
+    },
+    {
+        "id": "KCG-P-35646",
+        "name": "橋頭區公有地下停車場12",
+        "district": "橋頭區",
+        "type": "地下停車場",
+        "total_spots": 288,
+        "available_spots": 106,
+        "charge_info": "每小時 20 元"
+    },
+    {
+        "id": "KCG-P-53388",
+        "name": "橋頭區公有地下停車場13",
+        "district": "橋頭區",
+        "type": "地下停車場",
+        "total_spots": 260,
+        "available_spots": 55,
+        "charge_info": "每小時 20 元"
+    },
+    {
+        "id": "KCG-P-43258",
+        "name": "橋頭區公有地下停車場14",
+        "district": "橋頭區",
+        "type": "地下停車場",
+        "total_spots": 281,
+        "available_spots": 105,
+        "charge_info": "每小時 30 元"
+    },
+    {
+        "id": "KCG-P-33769",
+        "name": "橋頭區公有地下停車場15",
+        "district": "橋頭區",
+        "type": "地下停車場",
+        "total_spots": 142,
+        "available_spots": 97,
+        "charge_info": "每小時 20 元"
+    },
+    {
+        "id": "KCG-P-45383",
+        "name": "橋頭區公有地下停車場16",
+        "district": "橋頭區",
+        "type": "地下停車場",
+        "total_spots": 296,
+        "available_spots": 287,
+        "charge_info": "每小時 30 元"
+    },
+    {
+        "id": "KCG-P-45665",
+        "name": "橋頭區公有平面停車場17",
+        "district": "橋頭區",
+        "type": "平面停車場",
+        "total_spots": 222,
+        "available_spots": 221,
+        "charge_info": "每小時 20 元"
+    },
+    {
+        "id": "KCG-P-58866",
+        "name": "橋頭區公有立體停車場18",
+        "district": "橋頭區",
+        "type": "立體停車場",
+        "total_spots": 259,
+        "available_spots": 66,
+        "charge_info": "每小時 40 元"
+    }
+]
